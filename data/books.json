@@ -1,0 +1,47 @@
+{
+  "books": [
+    {
+      "isbn": "9780143127550",
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "reviews": {
+        "john": "An inspiring story about destiny and self-discovery.",
+        "sarah": "A bit overrated, but beautifully written."
+      }
+    },
+    {
+      "isbn": "9780439139601",
+      "title": "Harry Potter and the Goblet of Fire",
+      "author": "J.K. Rowling",
+      "reviews": {
+        "emma": "The Triwizard Tournament is my favorite part!",
+        "liam": "A magical and thrilling addition to the series."
+      }
+    },
+    {
+      "isbn": "9780062315007",
+      "title": "To Kill a Mockingbird",
+      "author": "Harper Lee",
+      "reviews": {
+        "oliver": "A timeless classic about justice and empathy.",
+        "mia": "One of the best books ever written."
+      }
+    },
+    {
+      "isbn": "9780743273565",
+      "title": "The Great Gatsby",
+      "author": "F. Scott Fitzgerald",
+      "reviews": {
+        "noah": "A poetic tragedy of love and the American dream."
+      }
+    },
+    {
+      "isbn": "9781501124020",
+      "title": "It Ends with Us",
+      "author": "Colleen Hoover",
+      "reviews": {
+        "ava": "Emotional and powerful. A must-read for contemporary fiction lovers."
+      }
+    }
+  ]
+}

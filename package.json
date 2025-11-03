@@ -1,0 +1,14 @@
+{
+  "name": "bookstore-api",
+  "version": "1.0.0",
+  "description": "Bookstore API and client demo using Express.js and Axios",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "client": "node client.js"
+  },
+  "dependencies": {
+    "axios": "^1.7.0",
+    "express": "^4.19.2"
+  }
+}

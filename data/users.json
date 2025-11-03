@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "username": "john",
+      "password": "12345"
+    },
+    {
+      "username": "emma",
+      "password": "password"
+    }
+  ]
+}
