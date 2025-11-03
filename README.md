@@ -8,7 +8,16 @@ A simple Node.js + Express Bookstore API with client-side Axios requests.
 ### 1️⃣ Install dependencies
 ```bash
 npm install
+
+npm start
+
+
+
+
+
 URL	                         Description
+
+http://localhost:3000         shows front web page
 
 http://localhost:3000/books
 	                           Get all books
